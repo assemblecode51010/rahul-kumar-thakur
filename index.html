@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Kumar Thakur portfolio</title>
+<meta name="claude:search" content="A 3D personal portfolio website for a digital and performance marketer. Visitors see a hero with floating 3D shapes and skill tags, then expertise in Facebook Ads, Google Ads, SEO, social media, analytics and AI automation, a campaign process, selected work with YouTube thumbnails, tools, experience and contact links. Light textured ground with orange accents and interactive tilting cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f2ef,#121113);--ink:light-dark(#18171a,#f3f1ee);--soft:light-dark(#5f5b63,#b3adb6);
+--card:light-dark(#ffffff,#1d1b20);--line:light-dark(#e4e1dc,#2e2b31);
+--or:#ff8a3d;--ord:#f26a1b;--dark:#18171a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;
+ background-image:radial-gradient(light-dark(rgba(0,0,0,.035),rgba(255,255,255,.03)) 1px,transparent 1px);background-size:5px 5px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+img,svg,canvas{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Urbanist,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.6vw,50px);font-weight:800;letter-spacing:-.02em}
+h2 em{font-style:normal;color:var(--or)}
+h3{font-size:21px;font-weight:800}
+p{margin:0}
+.band{padding-block:clamp(48px,7vw,100px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.head{text-align:center;max-width:720px;margin:0 auto}
+.lede{color:var(--soft);margin-top:14px;font-size:17px}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:8px 16px;font:700 15px Urbanist,sans-serif}
+
+/* nav */
+nav{position:sticky;top:12px;z-index:20;padding:0 max(5vw,16px)}
+nav .bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:16px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 20px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+nav .logo{font:900 20px Urbanist,sans-serif;text-decoration:none;white-space:nowrap}
+nav .logo b{color:var(--or)}
+nav .scroll{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .scroll a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;white-space:nowrap}
+nav .scroll a:hover{background:var(--bg)}
+nav .hire{background:var(--dark);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+:root[data-theme=dark] nav .hire{background:var(--or);color:#111}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav .hire{background:var(--or);color:#111}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+
+/* hero */
+.hero{position:relative;padding-top:clamp(36px,6vw,64px);padding-bottom:0;text-align:center;overflow:hidden}
+.hello{border:1.5px solid var(--ink);font-weight:600;font-family:Inter,sans-serif;font-size:14px;padding:6px 16px;position:relative}
+.hello::after{content:"";position:absolute;right:-26px;top:-14px;width:22px;height:22px;background:
+ linear-gradient(var(--or),var(--or)) 50% 0/3px 9px no-repeat,linear-gradient(60deg,transparent 45%,var(--or) 45% 55%,transparent 55%) 100% 70%/12px 10px no-repeat,linear-gradient(120deg,transparent 45%,var(--or) 45% 55%,transparent 55%) 0 70%/12px 10px no-repeat}
+.hero h1{font-size:clamp(40px,7.2vw,86px);font-weight:800;letter-spacing:-.03em;margin-top:18px}
+.hero h1 .nm{color:var(--or)}
+.hero h1 .wave{display:inline-block;width:.8em;height:.8em;vertical-align:-.06em;margin-left:.08em;transform-origin:70% 80%;animation:wave 2.4s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%,40%{transform:rotate(-8deg)}}
+.hero .sub{font:700 clamp(26px,4.2vw,52px)/1.08 Urbanist,sans-serif;letter-spacing:-.02em;margin-top:6px}
+.stage{position:relative;height:clamp(440px,62vw,640px);margin:clamp(8px,2vw,24px) auto 0;max-width:1240px;perspective:1000px;overflow:hidden}
+.stwrap{position:relative;max-width:1240px;margin:0 auto}
+.sun{position:absolute;left:50%;bottom:-38%;width:min(92vw,760px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
+ background:radial-gradient(circle at 35% 30%,#ffb27a,var(--or) 45%,var(--ord) 100%);box-shadow:inset -30px -40px 80px rgba(150,50,0,.25)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.me{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:86%;aspect-ratio:4/5;z-index:2;border-radius:999px 999px 0 0;overflow:hidden;border:8px solid #fff;border-bottom:0;box-shadow:0 30px 60px rgba(80,30,0,.35)}
+.me img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 20%}
+.tag{position:absolute;z-index:3;background:var(--dark);color:#fff;box-shadow:0 12px 24px rgba(0,0,0,.18);will-change:transform;transition:transform .2s ease-out}
+.tag i{width:20px;height:20px;border-radius:6px;background:var(--or);display:grid;place-items:center;font-style:normal}
+.tag i svg{width:13px;height:13px}
+.t1{left:16%;top:6%}.t2{right:20%;top:18%}.t3{left:20%;top:50%}.t4{right:14%;top:62%}.t5{left:8%;top:76%}
+.side{position:absolute;z-index:3;text-align:left;max-width:260px}
+.side.l{left:0;top:16%}
+.side.l .q{font:900 44px/1 Urbanist,sans-serif;color:var(--or);height:26px}
+.side.l p{color:var(--soft);font-size:15px}
+.side.r{right:0;top:34%;text-align:center}
+.side.r b{display:block;font:800 clamp(34px,4vw,48px)/1 Urbanist,sans-serif}
+.side.r span{display:block;color:var(--soft);font-size:15px;max-width:180px;margin:6px auto 0}
+.cta{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:4;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(24,23,26,.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.35)}
+.cta a{min-height:46px;display:inline-flex;align-items:center;gap:6px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;color:#fff;white-space:nowrap}
+.cta a.on{background:var(--or)}
+@media(max-width:860px){
+ .side{position:static;max-width:none;text-align:center;margin:0 auto}
+ .t1{left:4%;top:2%}.t2{right:4%;top:14%}.t3{left:2%;top:46%}.t4{right:2%;top:58%}.t5{display:none}
+ .tag{font-size:13px;padding:7px 12px}
+ .below{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center;padding-block:24px 36px;text-align:left}
+ .side.l .q{display:none}
+ .below .side.r{text-align:center}
+}
+@media(min-width:861px){.below{display:contents}}
+
+/* marquee */
+.strip{background:var(--dark);color:#fff;overflow:hidden;padding:18px 0;transform:rotate(-1.2deg);margin:-6px -10px 0;position:relative;z-index:5}
+.strip .row{display:flex;gap:36px;width:max-content;animation:mq 30s linear infinite;font:800 22px Urbanist,sans-serif;white-space:nowrap}
+.strip .row span::after{content:"✦";color:var(--or);margin-left:36px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.stat b{display:block;font:800 clamp(34px,4vw,48px)/1 Urbanist,sans-serif}
+.stat b em{font-style:normal;color:var(--or)}
+.stat span{display:block;color:var(--soft);margin-top:8px;font-size:15px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:start;margin-top:clamp(40px,6vw,80px)}
+.about .body p{font-size:17px}
+.about .body p+p{margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:15px}
+
+/* 3D tilt cards */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:40px;perspective:1100px}
+.tilt{transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .25s;will-change:transform}
+.tilt:hover{box-shadow:0 30px 50px rgba(0,0,0,.12)}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.svc .ic{width:58px;height:58px;border-radius:18px;background:var(--dark);display:grid;place-items:center;transform:translateZ(40px);box-shadow:0 10px 20px rgba(0,0,0,.18)}
+.svc .ic svg{width:30px;height:30px}
+.svc h3{transform:translateZ(26px)}
+.svc p{color:var(--soft);font-size:15px;transform:translateZ(14px)}
+.svc .tl{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.svc .tl span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg)}
+.svc.hot{background:var(--or);color:#1a0f08;border-color:var(--or)}
+.svc.hot p{color:#3d1f0c}.svc.hot .tl span{background:rgba(255,255,255,.4)}
+
+/* process */
+.process{background:var(--dark);color:#fff;border-radius:clamp(24px,4vw,48px);margin-inline:max(2vw,8px)}
+.process .lede{color:#c8c2cb}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:44px;counter-reset:s}
+.step{background:#242228;border-radius:22px;padding:22px;position:relative}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--or);color:#1a0f08;display:grid;place-items:center;font:800 18px Urbanist,sans-serif;margin-bottom:16px}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{color:#c8c2cb;font-size:14.5px}
+.funnel{margin-top:40px;display:grid;gap:8px;max-width:760px;margin-inline:auto}
+.funnel div{margin-inline:auto;border-radius:14px;padding:12px 18px;text-align:center;font-weight:700;color:#1a0f08}
+.funnel small{display:block;font-weight:500;font-size:13px;opacity:.8}
+@media(max-width:980px){.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-template-columns:minmax(0,1fr)}}
+
+/* work */
+.work{position:relative;border-radius:26px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.work .th{aspect-ratio:16/10;display:grid;place-items:center;position:relative;transform-style:preserve-3d}
+.work .th>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work:hover .th>img{transform:scale(1.05)}
+.work .th .yt{position:relative;width:58px;height:40px;border-radius:12px;background:#ff0033;display:grid;place-items:center;transform:translateZ(50px);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:36px;perspective:1100px}
+.vid{text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.vid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.vid div{padding:14px 16px}
+.vid b{display:block;font:700 16px/1.3 Urbanist,sans-serif}
+.vid span{display:block;color:var(--soft);font-size:13px;margin-top:6px}
+.work .th .obj{width:42%;transform:translateZ(50px) rotateX(10deg);filter:drop-shadow(0 18px 18px rgba(0,0,0,.3))}
+.work .th .k{position:absolute;left:14px;top:14px;background:rgba(0,0,0,.45);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
+.work .in{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work p{color:var(--soft);font-size:15px}
+.work .tl{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.work .tl span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg)}
+.work a.go{font-weight:700;color:var(--ord);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.work a.go:hover{text-decoration:underline}
+
+/* tools */
+.tools{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
+.tool{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 18px;font-weight:600}
+.tool i{width:12px;height:12px;border-radius:50%;background:var(--or);font-style:normal}
+.tool small{color:var(--soft);font-weight:500}
+
+/* journey */
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:44px}
+.tline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tline li{position:relative;padding:0 0 28px 26px}
+.tline li::before{content:"";position:absolute;left:-10px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--or)}
+.tline li.now::before{background:var(--or)}
+.tline .when{font-size:14px;font-weight:700;color:var(--ord)}
+.tline h3{margin:4px 0 2px;font-size:20px}
+.tline .org{font-weight:600}
+.tline p{color:var(--soft);font-size:15px;margin-top:6px}
+.boxes{display:flex;flex-direction:column;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.box .big{font:800 44px/1 Urbanist,sans-serif;color:var(--or);margin-top:12px}
+.box p{color:var(--soft);font-size:15px;margin-top:6px}
+.proj div{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.proj b{display:block;font:700 17px Urbanist,sans-serif}
+.proj small{display:block;color:var(--ord);font-weight:600;font-size:13px;margin:2px 0 4px}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--or);color:#1a0f08;border-radius:clamp(24px,4vw,48px) clamp(24px,4vw,48px) 0 0;margin-inline:max(2vw,8px)}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.contact h2{font-size:clamp(38px,6vw,72px)}
+.contact .lead{margin-top:16px;font-size:17px;max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;border:0;font-size:16px;cursor:pointer;background:var(--dark);color:#fff;font-family:inherit;margin-top:24px}
+#copied{font-size:14px;margin-top:10px;min-height:1.4em}
+.links{display:flex;flex-direction:column;gap:10px}
+.links a,.links div{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:rgba(255,255,255,.35);border-radius:18px;padding:16px 20px;text-decoration:none;min-height:60px;transition:transform .2s,background .2s}
+.links a:hover{background:rgba(255,255,255,.6);transform:translateX(6px)}
+.links span{font-size:14px;opacity:.75}
+.links strong{overflow-wrap:anywhere}
+@media(max-width:860px){.contact .grid{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--dark);color:#bdb6c0;font-size:14px;padding:22px max(5vw,16px);margin-inline:max(2vw,8px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:600px){nav .logo{display:none}nav .bar{padding-left:6px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections"><div class="bar">
+ <a class="logo" href="#top">Rahul<b>.</b></a>
+ <div class="scroll"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#process">Process</a><a href="#work">Work</a><a href="#journey">Experience</a></div>
+ <a class="hire" href="#contact">Hire me</a>
+</div></nav>
+
+<header class="band hero" id="top">
+ <span class="pill hello">Namaste</span>
+ <h1>I'm <span class="nm">Rahul</span><svg class="wave" viewBox="0 0 40 40" aria-hidden="true"><path d="M14 34c-5-4-9-10-10-14-1-3 2-4 4-2l5 6-6-12c-1-3 2-4 4-2l6 10-5-13c-1-3 3-4 4-1l6 12-3-10c-1-3 3-4 4-1l4 13c2-4 4-6 6-5 2 1 1 3 0 5l-3 8c-2 5-6 8-11 8-2 0-4-1-5-2z" fill="#ffc24b" stroke="#c77a12" stroke-width="1.5"/><path d="M30 4l2-3M35 8l3-2M27 2l0-2" stroke="#18171a" stroke-width="2" stroke-linecap="round"/></svg>,</h1>
+ <p class="sub">A Digital &amp; Performance Marketer</p>
+
+ <div class="stwrap"><div class="stage" id="stage">
+  <div class="sun" aria-hidden="true"></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="me" id="me"><img src="img/rahul.webp" alt="Rahul Kumar Thakur in a black blazer and maroon shirt"></div>
+
+  <span class="pill tag t1" data-d="18"><i><svg viewBox="0 0 16 16"><path d="M2 6h3l6-3v10L5 10H2z" fill="#18171a"/></svg></i>Digital Marketing</span>
+  <span class="pill tag t2" data-d="30"><i><svg viewBox="0 0 16 16"><path d="M3 13l4-10h2l4 10M5 9h6" stroke="#18171a" stroke-width="2" fill="none"/></svg></i>Facebook Ads</span>
+  <span class="pill tag t3" data-d="24"><i><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4" stroke="#18171a" stroke-width="2" fill="none"/><path d="M10 10l4 4" stroke="#18171a" stroke-width="2"/></svg></i>SEO</span>
+  <span class="pill tag t4" data-d="20"><i><svg viewBox="0 0 16 16"><path d="M3 13V8M7 13V5M11 13V2" stroke="#18171a" stroke-width="2.4"/></svg></i>Social Media</span>
+  <span class="pill tag t5" data-d="14"><i><svg viewBox="0 0 16 16"><path d="M3 13l4-10h2l4 10M5 9h6" stroke="#18171a" stroke-width="2" fill="none"/></svg></i>Google Ads</span>
+
+  <div class="cta"><a class="on" href="#work">Portfolio <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" stroke="#fff" stroke-width="2" fill="none"/></svg></a><a href="#contact">Hire me</a></div>
+ </div>
+
+  <div class="below">
+   <div class="side l"><div class="q">“</div><p>I help creators, brands and local shops reach the right people with ads, SEO and social content, and track every rupee so campaigns keep improving.</p></div>
+   <div class="side r"><b>2+ Years</b><span>in YouTube &amp; Instagram marketing</span></div>
+  </div>
+ </div>
+</header>
+
+<div class="strip" aria-hidden="true"><div class="row" id="mq"></div></div>
+
+<section class="band" id="about">
+ <div class="wrap">
+  <div class="stats">
+   <div class="stat"><b>2<em>+</em></b><span>Years on YouTube and Instagram</span></div>
+   <div class="stat"><b>2</b><span>YouTube channels: podcast and vlogs</span></div>
+   <div class="stat"><b>3</b><span>Brands: Giftonique, Asshads Clothing, Trust Educom</span></div>
+   <div class="stat"><b>4</b><span>Ad and content platforms: Google, Facebook, Instagram, YouTube</span></div>
+  </div>
+  <div class="about">
+   <h2>Marketing that's measured, <em>not guessed</em></h2>
+   <div class="body">
+    <p>I'm Rahul Kumar Thakur, a digital and performance marketer from Bhilai, Chhattisgarh. For more than two years I've worked on YouTube and Instagram, growing a podcast channel and a vlog channel. I now handle digital marketing for the gift and home decor brand Giftonique, and as a freelancer I shoot and market content for Asshads Clothing and run social media for Trust Educom.</p>
+    <p>My focus is performance: Facebook Ads, Instagram Ads and Google Ads campaigns, SEO, and social media that bring real enquiries and sales, backed by data analysis. I use prompt engineering and AI automation to research faster, create more content and report results clearly.</p>
+    <div class="chips"><span class="chip">Ownership mindset</span><span class="chip">Fast learner</span><span class="chip">Team collaboration</span><span class="chip">Clear communication</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="expertise" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><h2>What I <em>do</em></h2><p class="lede">Performance marketing first, backed by content, data and AI.</p></div>
+  <div class="grid3" id="svc"></div>
+ </div>
+</section>
+
+<section class="band process" id="process">
+ <div class="wrap">
+  <div class="head"><h2>How I run a <em>campaign</em></h2><p class="lede">The same five steps for a channel, an online store or a local shop.</p></div>
+  <div class="steps" id="steps"></div>
+  <div class="funnel" aria-label="Marketing funnel">
+   <div style="width:100%;background:#ffd0a8">Awareness<small>Reels, YouTube, SEO, reach campaigns</small></div>
+   <div style="width:82%;background:#ffae73">Consideration<small>Retargeting, content, Google Search ads</small></div>
+   <div style="width:64%;background:var(--or)">Conversion<small>Lead forms, offers, product ads</small></div>
+   <div style="width:46%;background:var(--ord)">Retention<small>Followers, WhatsApp, repeat customers</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="work">
+ <div class="wrap">
+  <div class="head"><h2>Selected <em>work</em></h2><p class="lede">YouTube channels and the brands I market for.</p></div>
+  <div class="grid3" id="cards"></div>
+  <div class="head" style="margin-top:72px"><h2>Videos I've <em>worked on</em></h2><p class="lede">Recent uploads from the podcast and vlog channels.</p></div>
+  <div class="vids" id="vids"></div>
+  <div class="head" style="margin-top:72px"><h2>Tools I <em>use</em></h2></div>
+  <div class="tools" id="tools"></div>
+ </div>
+</section>
+
+<section class="band" id="journey" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><h2>My <em>experience</em></h2></div>
+  <ol class="tline" id="tline" style="max-width:820px;margin:44px auto 0"></ol>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap grid">
+  <div>
+   <h2>Let's grow your brand</h2>
+   <p class="lead">Need ads that bring customers, an Instagram or YouTube page managed, or better Google rankings for your shop? Message me and I'll reply within a day.</p>
+   <button class="btn" id="copy" type="button">Copy email address</button>
+   <p id="copied" aria-live="polite"></p>
+  </div>
+  <div class="links">
+   <a href="mailto:rahulkumarthakur.works@gmail.com"><span>Email</span><strong>rahulkumarthakur.works@gmail.com</strong></a>
+   <a href="tel:+918877466804"><span>Phone / WhatsApp</span><strong>+91 88774 66804</strong></a>
+   <a href="https://www.instagram.com/rahulxbuild/" target="_blank" rel="noopener"><span>Instagram</span><strong>@rahulxbuild</strong></a>
+   <a href="https://www.linkedin.com/in/rahul-kumar-thakur14" target="_blank" rel="noopener"><span>LinkedIn</span><strong>rahul-kumar-thakur14</strong></a>
+   <a href="https://x.com/Rahul51010jsr" target="_blank" rel="noopener"><span>X</span><strong>@Rahul51010jsr</strong></a>
+   <div><span>Based in</span><strong>Bhilai, Chhattisgarh, India</strong></div>
+  </div>
+ </div>
+</section>
+<footer><div class="wrap"><span>Rahul Kumar Thakur · Digital &amp; performance marketing</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+ const $=id=>document.getElementById(id);
+ const icon={
+  ads:'<path d="M5 22l7-16h4l7 16M8 16h12" stroke="#ff8a3d" stroke-width="3" fill="none" stroke-linecap="round"/>',
+  meta:'<path d="M3 18c2-8 5-11 7-11 4 0 8 14 12 14 2 0 3-2 3-5s-2-9-5-9c-4 0-7 9-10 11-2 1-5 1-7 0z" stroke="#ff8a3d" stroke-width="2.6" fill="none"/>',
+  seo:'<circle cx="12" cy="12" r="7" stroke="#ff8a3d" stroke-width="3" fill="none"/><path d="M17 17l7 7" stroke="#ff8a3d" stroke-width="3" stroke-linecap="round"/>',
+  social:'<rect x="5" y="5" width="18" height="18" rx="5" stroke="#ff8a3d" stroke-width="2.6" fill="none"/><circle cx="14" cy="14" r="4" stroke="#ff8a3d" stroke-width="2.6" fill="none"/><circle cx="19" cy="9" r="1.5" fill="#ff8a3d"/>',
+  data:'<path d="M5 23V14M11 23V9M17 23V12M23 23V5" stroke="#ff8a3d" stroke-width="3.4" stroke-linecap="round"/>',
+  ai:'<rect x="7" y="7" width="14" height="14" rx="3" stroke="#ff8a3d" stroke-width="2.6" fill="none"/><path d="M11 3v4M17 3v4M11 21v4M17 21v4M3 11h4M3 17h4M21 11h4M21 17h4" stroke="#ff8a3d" stroke-width="2.2"/>',
+  shop:'<path d="M4 10l2-6h16l2 6zM6 10v14h16V10" stroke="#ff8a3d" stroke-width="2.6" fill="none" stroke-linejoin="round"/><path d="M12 24v-7h4v7" stroke="#ff8a3d" stroke-width="2.6" fill="none"/>',
+  video:'<rect x="3" y="7" width="16" height="14" rx="3" stroke="#ff8a3d" stroke-width="2.6" fill="none"/><path d="M19 12l6-4v12l-6-4z" fill="#ff8a3d"/>'
+ };
+ const svc=[
+  {i:'ads',h:'Google Ads',p:'Search, display and YouTube campaigns built around keywords people actually type when they want to buy.',t:['Search ads','YouTube ads','Keyword research'],hot:1},
+  {i:'meta',h:'Facebook & Instagram Ads',p:'Meta Ads campaigns on Facebook and Instagram with the right audience, creative and budget, from reach to leads and sales.',t:['Facebook Ads','Instagram Ads','Lead ads','Retargeting']},
+  {i:'seo',h:'SEO',p:'On-page SEO, keywords and local SEO so websites, YouTube videos and shops show up in search.',t:['On-page','Local SEO','YouTube SEO']},
+  {i:'social',h:'Social media marketing',p:'Content plans, reels, captions and posting for Instagram and YouTube that grow followers and engagement.',t:['Instagram','YouTube','Content plans']},
+  {i:'data',h:'Data analytics',p:'Reading campaign and channel numbers, finding what works, and turning it into clear reports and next steps.',t:['Reporting','A/B testing','Insights']},
+  {i:'ai',h:'AI automation & prompts',p:'Prompt engineering and simple automations that speed up research, copy, content ideas and replies.',t:['Prompt engineering','Generative AI','Workflows']},
+  {i:'shop',h:'E-commerce management',p:'Product listings, offers and campaigns that bring traffic to an online store and turn it into orders.',t:['Listings','Product ads','Offers']},
+  {i:'video',h:'Short-form video editing',p:'Basic editing for reels, shorts and ad creatives that are quick, clean and made for mobile.',t:['CapCut','InShot','Premiere Pro (basic)']}
+ ];
+ $('svc').innerHTML=svc.map(s=>`<div class="svc tilt${s.hot?' hot':''}"><div class="ic"><svg viewBox="0 0 28 28">${icon[s.i]}</svg></div><h3>${s.h}</h3><p>${s.p}</p><div class="tl">${s.t.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+ const steps=[
+  ['Research','Understand the business, audience, competitors and the keywords people search.'],
+  ['Plan','Set the goal, budget, platforms and the content or ad creatives needed.'],
+  ['Launch','Set up Facebook Ads, Instagram Ads and Google Ads campaigns, posts and tracking.'],
+  ['Analyse','Check reach, clicks, cost per lead and sales against the goal.'],
+  ['Optimise','Cut what doesn\'t work, test new creatives and scale what does.']
+ ];
+ $('steps').innerHTML=steps.map(([h,p],i)=>`<div class="step tilt"><div class="n">${i+1}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+ const words=['Facebook Ads','Google Ads','Instagram Ads','Performance Marketing','SEO','Social Media Marketing','Data Analytics','AI Automation','Prompt Engineering','E-Commerce','Content Creation'];
+ $('mq').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
+
+ const ytb='<span class="yt"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z" fill="#fff"/></svg></span>';
+ const objs={
+  hanger:'<svg class="obj" viewBox="0 0 100 100"><path d="M50 22a7 7 0 1 1 7 7c-4 0-7 2-7 6l38 26c4 3 2 9-3 9H15c-5 0-7-6-3-9l38-26" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 70h60l-6 26H26z" fill="#fff"/><path d="M38 70l12 14 12-14" stroke="#1d6b5f" stroke-width="4" fill="none"/></svg>'
+ };
+ const work=[
+  {t:'Spreadly TV',k:'Podcast · YouTube',img:'img/kS5hc63sUqs.jpg',yt:1,d:'Our podcast channel on YouTube: publishing episodes and clips, thumbnails, YouTube SEO and promotion on Instagram to grow the audience.',tags:['YouTube growth','Thumbnails','YouTube SEO'],u:'https://www.youtube.com/@spreadlytv',l:'Watch on YouTube'},
+  {t:'The Crazy Rakesh Vlogs',k:'Vlogs · YouTube',img:'img/uySyl6UKhL8.jpg',yt:1,d:'A vlog channel where I work on content, titles, thumbnails, shorts and reels made for reach on YouTube and Instagram.',tags:['Content strategy','Shorts & reels','CapCut'],u:'https://www.youtube.com/@TheCrazyRakeshVlogs',l:'Watch on YouTube'},
+  {t:'Giftonique',k:'Gifts & home decor · e-commerce',img:'img/gift-products.jpg',d:'Digital marketing for Giftonique, an Indian online store for modern gifts, decorative lamps and home decor: social media, product content and Facebook &amp; Instagram Ads that bring shoppers to the store.',tags:['Facebook Ads','E-commerce','Social media'],u:'https://giftonique.com/',l:'Visit giftonique.com'},
+  {t:'Asshads Clothing',k:'Freelance · fashion store',img:'img/asshads.jpg',d:'A streetwear clothing store in Jamshedpur. I shoot store and product photos and reels, and support its Instagram content and Facebook Ads to bring shoppers in-store and online.',tags:['Product shoots','Reels','Instagram','Facebook Ads'],u:'https://www.instagram.com/asshads_clothing/',l:'See on Instagram'},
+  {t:'Trust Educom',k:'Freelance · e-learning',img:'img/trusteducom.jpg',d:'An e-learning and career-skills institute in Bhilai. I work on its Instagram marketing: social media creatives, admission campaigns and posts that bring in student enquiries.',tags:['Social media','Creatives','Lead generation'],u:'https://www.instagram.com/trusteducom.official/',l:'See on Instagram'}
+ ];
+ $('cards').innerHTML=work.map(w=>`<article class="work tilt"><div class="th" style="background:${w.bg||'#222'}">${w.img?`<img src="${w.img}" alt="" loading="lazy">`:objs[w.o]}${w.yt?ytb:''}<span class="k">${w.k}</span></div><div class="in"><h3>${w.t}</h3><p>${w.d}</p><div class="tl">${w.tags.map(x=>`<span>${x}</span>`).join('')}</div><a class="go" href="${w.u}"${w.u[0]==='#'?'':' target="_blank" rel="noopener"'}>${w.l} →</a></div></article>`).join('');
+
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const vids=[
+  ['kS5hc63sUqs','From Struggle to Success | Evergreen Vishal Ki Real Life Journey | Full Podcast','Spreadly TV'],
+  ['cfFh8y567KM','Royal Challengers Bangalore: The legacy lives on','Spreadly TV'],
+  ['uySyl6UKhL8','Senior Farewell 2022–2026 | The Final Chapter Begins','The Crazy Rakesh Vlogs'],
+  ['6c0Voztg7CY','VYOM 2026 Grand Finale | DJ Night + Prize Distribution','The Crazy Rakesh Vlogs']
+ ];
+ $('vids').innerHTML=vids.map(([id,t,c])=>`<a class="vid tilt" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"><img src="img/${id}.jpg" alt="" loading="lazy"><div><b>${esc(t)}</b><span>${esc(c)} · YouTube</span></div></a>`).join('');
+
+ const tools=[['Facebook Ads Manager',''],['Google Ads',''],['CapCut',''],['InShot',''],['Premiere Pro','basic'],['Canva',''],['Generative AI tools',''],['Google Workspace',''],['Microsoft Office','']];
+ $('tools').innerHTML=tools.map(([n,s])=>`<span class="tool"><i></i>${n}${s?` <small>${s}</small>`:''}</span>`).join('');
+
+ const tl=[
+  {w:'2+ years · present',h:'Social media & YouTube marketing',o:'Spreadly TV and The Crazy Rakesh Vlogs',p:'Growing a podcast channel and a vlog channel on YouTube and Instagram through content, SEO and short-form video.',now:1},
+  {w:'Present',h:'Digital marketing',o:'Giftonique',p:'Social media, Facebook &amp; Instagram Ads and product content for an online gifts and home decor brand.',now:1},
+  {w:'Present',h:'Freelance digital marketer',o:'Asshads Clothing and Trust Educom',p:'Product photo and reel shoots, Instagram content and Facebook Ads for a Jamshedpur clothing store, and social media marketing for a Bhilai e-learning institute.',now:1},
+  {w:'Sep 2023 – Dec 2024',h:'Core Executive Coordinator',o:'RUBI – Rungta Business Incubator, Bhilai',p:'Coordinated team communication, documentation and execution across multiple initiatives.'}
+ ];
+ $('tline').innerHTML=tl.map(x=>`<li class="${x.now?'now':''}"><div class="when">${x.w}</div><h3>${x.h}</h3><div class="org">${x.o}</div><p>${x.p}</p></li>`).join('');
+
+ const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+ if(!calm&&fine){
+  document.querySelectorAll('.tilt').forEach(el=>{
+   el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg) translateZ(10px)`});
+   el.addEventListener('pointerleave',()=>{el.style.transform=''});
+  });
+  const stage=$('stage'),tags=[...document.querySelectorAll('.tag')];
+  stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+   tags.forEach(t=>{const d=+t.dataset.d;t.style.transform=`translate3d(${x*d}px,${y*d}px,0) rotateY(${x*20}deg) rotateX(${-y*20}deg)`});
+   window.__ptr={x,y}});
+  stage.addEventListener('pointerleave',()=>{tags.forEach(t=>t.style.transform='');window.__ptr={x:0,y:0}});
+ }
+
+ const msg=$('copied');
+ $('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('rahulkumarthakur.works@gmail.com');msg.textContent='Email address copied.'}
+  catch(e){msg.textContent='Copy blocked here. The address is rahulkumarthakur.works@gmail.com'}
+ });
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+ const T=window.THREE,cv=document.getElementById('gl');
+ if(T&&cv){
+  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const r=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  r.setPixelRatio(Math.min(devicePixelRatio,2));
+  const sc=new T.Scene(),cam=new T.PerspectiveCamera(40,1,.1,100);cam.position.set(0,0,14);
+  sc.add(new T.AmbientLight(0xffffff,.65));
+  const dl=new T.DirectionalLight(0xffffff,.9);dl.position.set(-5,8,6);sc.add(dl);
+  const pl=new T.PointLight(0xffb27a,.8);pl.position.set(5,-2,6);sc.add(pl);
+  const M=(c,o={})=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.32,metalness:.15},o));
+  const or=M(0xff8a3d),dk=M(0x1d1b20,{roughness:.25}),wh=M(0xffffff,{roughness:.4}),gd=M(0xffc24b,{metalness:.55,roughness:.25});
+  const items=[];
+  const add=(mesh,x,y,z,s)=>{mesh.position.set(x,y,z);mesh.userData={x,y,s:s||1,ph:Math.random()*6};sc.add(mesh);items.push(mesh);return mesh};
+  // ring around the portrait
+  const ring=new T.Mesh(new T.TorusGeometry(4.4,.07,16,140),dk);ring.rotation.x=1.25;ring.position.set(0,-1.2,-2);sc.add(ring);
+  // 3D bar chart
+  const chart=new T.Group();
+  [0.8,1.3,1.9,2.6].forEach((h,i)=>{const b=new T.Mesh(new T.BoxGeometry(.42,h,.42),i===3?or:wh);b.position.set(i*.58,h/2,0);chart.add(b)});
+  chart.rotation.set(.25,-.5,0);add(chart,-6.2,-3.2,0);
+  // floating shapes
+  add(new T.Mesh(new T.IcosahedronGeometry(.75,0),or),5.6,2.6,1);
+  add(new T.Mesh(new T.TorusGeometry(.55,.22,20,48),dk),-5.4,2.2,.5);
+  add(new T.Mesh(new T.SphereGeometry(.38,32,32),wh),3.9,-1.3,2.4);
+  add(new T.Mesh(new T.OctahedronGeometry(.45,0),dk),-3.6,.3,2);
+  // coins
+  for(let i=0;i<3;i++){const c=new T.Mesh(new T.CylinderGeometry(.5,.5,.12,40),gd);c.rotation.x=1.2;add(c,5.6+i*.15,-2.6+i*.2,.2+i*.05)}
+  // cone megaphone
+  const cone=new T.Mesh(new T.ConeGeometry(.5,1.1,32,1,true),or);cone.material.side=T.DoubleSide;cone.rotation.z=-1.9;add(cone,-2.6,3.6,-.5);
+  const fit=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;
+   cam.position.z=w<700?20:14;cam.updateProjectionMatrix();if(calm)r.render(sc,cam)};
+  const ro=new ResizeObserver(fit);ro.observe(cv);fit();
+  let t=0;
+  const loop=()=>{t+=.016;const p=window.__ptr||{x:0,y:0};
+   items.forEach((m,i)=>{m.position.y=m.userData.y+Math.sin(t+m.userData.ph)*.18;m.rotation.y+=.006+(i%3)*.002;});
+   ring.rotation.z+=.0015;
+   sc.rotation.y+=((p.x*.35)-sc.rotation.y)*.05;sc.rotation.x+=((p.y*.2)-sc.rotation.x)*.05;
+   r.render(sc,cam);requestAnimationFrame(loop)};
+  if(calm)r.render(sc,cam);else loop();
+ }
+}
+</script>
+</body>
+</html>
