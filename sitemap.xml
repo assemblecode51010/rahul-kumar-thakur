@@ -2,11 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rahulkumarthakur.in/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.rahulkumarthakur.in/img/og.jpg</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.rahulkumarthakur.in/facebook-ads-bhilai.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.rahulkumarthakur.in/google-ads-bhilai.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.rahulkumarthakur.in/seo-bhilai.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.rahulkumarthakur.in/social-media-marketing-bhilai.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
